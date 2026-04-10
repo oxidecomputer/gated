@@ -1,8 +1,8 @@
 # gated
 
 gated allows to "close the gate" in a repository, preventing PRs from being
-merged until the gate is re-opened. It can be configured with one-off
-invocations of `gated.sh`, with no persistent service needed.
+merged until the gate is re-opened. It can be used with one-off invocations of
+`gated.sh`, no persistent service is needed.
 
 ## Usage
 
@@ -55,5 +55,5 @@ to create a CI check with the required name, allowing that PR to be merged. Due
 to limitations of the GitHub API, the check has to be manually created every
 time a new commit is pushed on the PR.
 
-[ruleset]: https://docs.github.com/en/enterprise-cloud@latest/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets
+[GitHub ruleset]: https://docs.github.com/en/enterprise-cloud@latest/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets
 [commit status API]: https://docs.github.com/en/rest/commits/statuses
