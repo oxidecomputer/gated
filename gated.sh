@@ -44,7 +44,8 @@ function status {
     require_arg_count 1 $@
     repo="$1"
 
-    if [[ "$(get_existing_ruleset "$repo")" != "" ]]; then
+    existing="$(get_existing_ruleset "$repo")"
+    if [[ "$existing" != "" ]]; then
         echo "The gate is $(fmt_bold_red CLOSED) in $(fmt_cyan "$repo")."
     else
         echo "The gate is $(fmt_bold_green OPEN) in $(fmt_cyan "$repo")."
