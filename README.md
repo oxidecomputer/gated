@@ -16,6 +16,8 @@ permissions (in the `GITHUB_TOKEN` environment variable):
 | Commit statuses | Read and write |
 | Pull requests   | Read-only      |
 
+If you use the `gh` CLI, you can extract your token with `gh auth token`.
+
 **Close the gate:**
 
 ```
