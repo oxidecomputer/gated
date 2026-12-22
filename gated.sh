@@ -138,7 +138,7 @@ function api {
     set -e
 
     if [[ "$code" -eq 0 ]]; then
-        echo "$response"
+        printf '%s' "$response"
     else
         # Try to pretty print the error as JSON.
         message="$(echo "$response" | jq . 2>/dev/null || echo "$response")"
